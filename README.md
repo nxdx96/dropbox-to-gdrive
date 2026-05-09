@@ -469,15 +469,3 @@ sqlite3 checkpoint.db "VACUUM;"
 ## License
 
 MIT License - see LICENSE file for details.
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Add tests for new functionality
-4. Ensure all tests pass
-5. Submit a pull request
-
-## Support
-
-For issues and feature requests, please open an issue on GitHub.
